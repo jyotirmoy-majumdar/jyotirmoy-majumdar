@@ -16,6 +16,15 @@ I enjoy combining technical problem-solving with creativity to bring ideas to li
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=jyotirmoy-majumdar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jyotirmoy-majumdar/jyotirmoy-majumdar/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jyotirmoy-majumdar/jyotirmoy-majumdar/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/jyotirmoy-majumdar/jyotirmoy-majumdar/output/github-snake.svg" />
+</picture>
+
+---
+
 [![](https://komarev.com/ghpvc/?username=jyotirmoy-majumdar&icon=1&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
