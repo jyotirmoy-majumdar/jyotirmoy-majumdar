@@ -24,7 +24,6 @@ I enjoy combining technical problem-solving with creativity to bring ideas to li
 </picture>
 
 ---
-
-[![](https://komarev.com/ghpvc/?username=jyotirmoy-majumdar&icon=1&color=0)](https://visitcount.itsvg.in)
+![Profile Views](https://komarev.com/ghpvc/?username=jyotirmoy-majumdar&style=flat-square&color=blue)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
